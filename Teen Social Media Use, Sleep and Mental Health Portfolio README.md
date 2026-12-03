@@ -37,12 +37,4 @@ MySQL, Power BI, DAX
 - The patterns are unusually clean, and most other variables are uncorrelated, which suggests the data is simulated rather than real.
 - This analysis shows relationships, not causes.
 
-## Next Steps
-
-Build a classification model in Python to predict depression, handling the class imbalance with class weights or SMOTE and judging it on recall and precision, not accuracy.
-
-## Before You Publish
-
-1. Add your dashboard screenshots to the repository, one for each page.
-2. Add the .pbix file and your SQL scripts (the table creation and the queries) in a folder.
-3. Include a link to the dataset source if you know where you downloaded it from.
+Source: Teen Mental Health Dataset on Kaggle by jahanzibamini, https://www.kaggle.com/datasets/jahanzibamini/teen-mental-health-dataset. The license was not confirmed, so the CSV is not included in this repository. To reproduce the analysis, download the file from the link above and save it as Teen_Mental_Health_Dataset.csv in a folder named data.
